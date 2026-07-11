@@ -1,0 +1,9 @@
+﻿pandas
+numpy
+streamlit
+plotly
+requests
+python-dotenv
+matplotlib
+openpyxl
+reportlab
