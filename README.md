@@ -1,7 +1,6 @@
 🌟 Lumio - AI-Powered Data Quality & Cleaning Agent
 Lumio is an intelligent multi-agent system that automatically analyzes datasets, detects quality issues, cleans messy data, and generates actionable recommendations for users.
 
-Built for the Mesh API AI Hackathon.
 
 🚀 Features
 ✅ Dataset Scanner Agent
@@ -21,7 +20,6 @@ Cleans text columns.
 Converts date columns.
 ✅ Recommendation Agent
 
-Generates AI-powered recommendations using Mesh API.
 Suggests preprocessing steps and next actions.
 ✅ Streamlit Web Application
 
